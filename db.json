@@ -1,0 +1,34 @@
+{
+  "dishes": [
+    {
+      "id": 1,
+      "name": "Dosa",
+      "price": 70,
+      "category": "Breakfast"
+    },
+    {
+      "id": 2,
+      "name": "Idly",
+      "price": 50,
+      "category": "Breakfast"
+    },
+    {
+      "id": 3,
+      "name": "Upma",
+      "price": 50,
+      "category": "Breakfast"
+    },
+    {
+      "id": 4,
+      "name": "Biriyani",
+      "price": 50,
+      "category": "Dinner"
+    },
+    {
+      "id": 5,
+      "name": "Biriyani",
+      "price": 100,
+      "category": "Dinner"
+    }
+  ]
+}
